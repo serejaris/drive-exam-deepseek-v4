@@ -1,9 +1,17 @@
 node_modules/
 .env
 .env.local
+.env.*.local
 .next/
 dist/
 build/
+out/
 *.log
 .DS_Store
 .vercel/
+# Prisma
+prisma/dev.db
+prisma/migrations/dev.db-journal
+# Next.js types cache
+next-env.d.ts.bak
+
